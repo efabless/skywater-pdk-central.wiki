@@ -1,46 +1,6 @@
 ## SkyWater / Google / Efabless SKY130 OpenMPW Resources 
 This is an initial version of this information -  work in progress
 
-
-## Contents
-
-- [Join the community](#Join-the-community)
-- [Miscellaneous News Articles](#Miscellaneous-News-Articles)
-- [LinkedIn Posts](#LinkedIn-Posts)
-- [Open Source MPW Test SoC - Caravel](#Open-Source-MPW-Test-SoC---Caravel)
-- [Community designs and tools](#Community-designs-and-tools)
-  - [Repositories targeting Google-funded MPW-ONE](#Repositories-targeting-Google-funded-MPW-ONE)
-  - [Useful Repositories](#Useful-Repositories)
-- [Jumpstarter Videos](#Jumpstarter-Videos)
-- [Conferences and Workshops](#Conferences-and-Workshops)
-- [FOSSi Foundation Dialup Talk Series](#FOSSi-Foundation-Dialup-Talk-Series)
-- [Podcasts](#Podcasts)
-- [University Courses and activities](#University-Courses-and-Activities)
-
-
-## Join the community
-- [Signup here and we'll send you an invite]( https://join.skywater.tools)
-
-## Miscellaneous News Articles
-- [Open Source ASICs Take a Giant Leap Forward with the First Ever Open Foundry PDK](https://ef.link/sWXY4)
-- [Google Partners with SkyWater and Efabless to Enable Open Source Manufacturing of Custom ASICs](https://ef.link/TJLAA)
-- [Open Source MPW Program - Skywater Technology](https://ef.link/b00FP)
-- [Efabless - Open Source MPW Shuttle Program](https://ef.link/4WaIo)
-- [Create Free Silicon Chips Courtesy of Google, SkyWater, and Efabless!](https://ef.link/GmSFT)
-
-### Other Articles 
-- https://ef.link/GUAxX 
-- https://ef.link/yML5f 
-- https://ef.link/JOlP9 
-- https://ef.link/SbTsr 
-- https://ef.link/78ajq 
-- https://ef.link/VlLNt
-
-## LinkedIn Posts
-https://www.linkedin.com/in/mkkassem/detail/recent-activity/shares/ \
-https://www.linkedin.com/in/mike-wishart-81480612/detail/recent-activity/shares/ \
-https://www.linkedin.com/company/efabless-com
-
 ## Open Source MPW Test SoC - Caravel
 * [Open Source Test Harness - Caravel](https://github.com/efabless/caravel)
 * [OpenLane - Full Open Source RTL2GDS Compiler](https://github.com/efabless/openlane)
